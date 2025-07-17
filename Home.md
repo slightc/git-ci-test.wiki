@@ -1,8 +1,5 @@
 Welcome to the git-ci-test wiki! 123123
 
-[[未命名]]
-
-
+![[test.canvas]]
 ![](./attachments/image.webp)
 
-![](./attachments/image-1.webp)
